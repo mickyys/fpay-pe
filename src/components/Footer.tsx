@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/SiteLink";
 import { Logo } from "./Logo";
 import { footerMore, footerSellers } from "@/lib/site";
 
@@ -8,9 +8,9 @@ async function Year() {
 }
 
 export function Footer() {
-  const cls = "inline-flex min-h-9 items-center text-sm text-slate-300 transition-colors hover:text-white";
+  const cls = "inline-flex min-h-11 items-center text-sm text-blue-100 underline decoration-transparent underline-offset-4 transition-colors hover:text-white hover:decoration-current focus-visible:outline-white";
   return (
-    <footer className="mt-24 bg-navy text-white">
+    <footer className="bg-navy text-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 md:grid-cols-[1.3fr_1fr_1fr]">
         <div>
           <div className="inline-block rounded-xl bg-white p-3"><Logo className="h-8 w-auto" /></div>
@@ -31,7 +31,7 @@ export function Footer() {
           </ul>
         </nav>
       </div>
-      <div className="border-t border-white/10 px-4 py-5 text-center text-xs text-slate-300">
+      <div className="border-t border-white/15 px-5 py-6 text-center text-sm text-blue-100">
         © <Year /> Digital Payments Perú S.A.C. · RUC 20605857605 · Av. Paseo de la República 3220, San Isidro, Lima
       </div>
     </footer>

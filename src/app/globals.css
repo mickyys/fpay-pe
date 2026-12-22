@@ -27,3 +27,58 @@ body { background: #fff; color: var(--color-ink); font-family: var(--font-sans);
 .legal a { color: var(--color-brand-dark); text-decoration: underline; }
 details > summary { list-style: none; }
 details > summary::-webkit-details-marker { display: none; }
+
+@theme {
+  --color-ck-bg: #eeeeee;
+  --color-ck-pistachio: #8fca00;
+  --color-ck-lime: #aad63e;
+  --color-ck-ink: #333333;
+  --color-ck-gray: #767676;
+  --color-ck-gray-dark: #4a4a4a;
+  --color-ck-line: #e7e7e7;
+  --color-ck-soft: #f8f8f8;
+  --font-lato: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Tema v2: mismo sitio con el estilo del checkout (Lato, verdes, tarjetas blancas sobre gris) */
+[data-theme="v2"] {
+  --color-brand: #6fa300;
+  --color-brand-dark: #4d7d00;
+  --color-navy: #333333;
+  --color-ink: #333333;
+  --color-muted: #666666;
+  --color-line: #e7e7e7;
+  --color-surface: #eeeeee;
+  --color-green: #4d7d00;
+  --color-green-soft: #f1f8e0;
+  --color-green-bright: #8fca00;
+  --color-blue-50: #f1f8e0;
+  --color-blue-100: #e7e7e7;
+  --color-slate-300: #d4d4d4;
+  --color-slate-200: #e7e7e7;
+  --radius-xl: 5px;
+  --radius-2xl: 5px;
+  --radius-3xl: 5px;
+  --font-sans: var(--font-lato), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-sans);
+  background: #eeeeee;
+  color: #333333;
+}
+[data-theme="v2"] .hero-bg { background: #fff; }
+[data-theme="v2"] header { background: #fcfcfc; }
+[data-theme="v2"] h1, [data-theme="v2"] h2, [data-theme="v2"] h3 { letter-spacing: -0.01em; }
+[data-theme="v2"] :focus-visible { outline-color: #8fca00; }
+
+/* v2 · pulido: encabezado, páginas internas y tarjetas */
+[data-theme="v2"] header { box-shadow: 0 1px 0 #e7e7e7, 0 6px 20px -16px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+[data-theme="v2"] .hero-bg { background: #fff; border-bottom: 3px solid #8fca00; }
+[data-theme="v2"] .hero-bg h1 { font-weight: 700; letter-spacing: -0.02em; }
+[data-theme="v2"] .font-extrabold { font-weight: 700; }
+[data-theme="v2"] article, [data-theme="v2"] form { box-shadow: 1px 1px 5px rgba(0,0,0,.08); background: #fff; border-color: transparent; }
+[data-theme="v2"] input, [data-theme="v2"] select, [data-theme="v2"] textarea { border-radius: 5px; border-color: #e7e7e7; }
+[data-theme="v2"] input:focus, [data-theme="v2"] select:focus, [data-theme="v2"] textarea:focus { border-color: #8fca00; }
+
+/* v2 · preguntas frecuentes (colores fijos de v1) */
+[data-theme="v2"] [class*="border-[#b7cce1]"], [data-theme="v2"] [class*="border-[#c9def7]"], [data-theme="v2"] [class*="border-[#b8d4f3]"] { border-color: #e7e7e7; }
+[data-theme="v2"] details[open] { border-color: #8fca00; }
+[data-theme="v2"] input[type="text"]:focus { border-color: #8fca00; }

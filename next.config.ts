@@ -12,6 +12,11 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  async rewrites() {
+    return [
+      { source: "/v2/:path((?!pago).*)", destination: "/:path" },
+    ];
+  },
   async redirects() {
     return [
       { source: "/comercios-sellers", destination: "/", permanent: true },
