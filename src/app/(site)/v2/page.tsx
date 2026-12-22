@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "@/lib/site";
 import Link from "@/components/SiteLink";
 import { ArrowRight, Banknote, Calculator, Check, KeyRound, LogIn, Mail, MessageCircle, ReceiptText, ShieldCheck, Wallet, Zap } from "lucide-react";
 import { Faq } from "@/components/Faq";
@@ -51,7 +52,7 @@ export default function HomeV2() {
             <div className="overflow-hidden rounded-[5px] border border-line bg-white shadow-[0_18px_40px_-24px_rgba(0,0,0,0.35)]">
               <div aria-hidden className="flex items-center gap-1.5 border-b border-line bg-[#fcfcfc] px-4 py-3"><span className="size-2.5 rounded-full bg-[#d4d4d4]" /><span className="size-2.5 rounded-full bg-[#d4d4d4]" /><span className="size-2.5 rounded-full bg-[#d4d4d4]" /></div>
               <div className="relative aspect-[1.38] bg-surface">
-                <Image src="/img/VitrinaDesk-Fpay_PE.png" alt="Vista del portal Fpay" fill preload unoptimized className="object-cover object-right" />
+                <Image src={asset("/img/VitrinaDesk-Fpay_PE.png")} alt="Vista del portal Fpay" fill preload unoptimized className="object-cover object-right" />
               </div>
             </div>
             <figcaption className="absolute -bottom-5 left-4 flex items-center gap-3 rounded-[5px] bg-white px-4 py-3 shadow-[1px_1px_12px_rgba(0,0,0,0.16)] sm:left-[-1.5rem]">

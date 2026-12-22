@@ -1,3 +1,6 @@
+export const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+export const asset = (path: string) => `${BASE_PATH}${path}`;
+
 export const PORTAL_LOGIN = "https://fpay.pe/comercios/cuenta/login";
 export const PORTAL_FORGOT = "https://fpay.pe/comercios/cuenta/forgot-password";
 export const WHATSAPP = "https://wa.link/oiyxeh";

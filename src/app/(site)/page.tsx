@@ -1,5 +1,6 @@
 import Link from "@/components/SiteLink";
 import Image from "next/image";
+import { asset } from "@/lib/site";
 import { ArrowRight, Wallet, Banknote, Zap, Mail, KeyRound, LogIn, MessageCircle, Monitor, Calculator, ReceiptText, Store } from "lucide-react";
 import { Faq } from "@/components/Faq";
 import { faqs, PORTAL_FORGOT, PORTAL_LOGIN, WHATSAPP } from "@/lib/site";
@@ -36,7 +37,7 @@ export default function Home() {
           <figure className="relative mx-auto w-full max-w-xl overflow-hidden rounded-[2rem] border border-white bg-white/75 p-2 shadow-[0_22px_55px_-29px_#0b2a6b66]">
             <div className="relative isolate flex aspect-[1.38] items-center justify-center overflow-hidden rounded-[1.55rem] bg-green-soft">
               <Monitor aria-hidden className="size-20 text-green" />
-              <Image src="/img/VitrinaDesk-Fpay_PE.png" alt="" fill preload unoptimized className="object-cover object-right" />
+              <Image src={asset("/img/VitrinaDesk-Fpay_PE.png")} alt="" fill preload unoptimized className="object-cover object-right" />
             </div>
             <figcaption className="absolute top-5 left-5 flex items-center gap-2 rounded-full bg-white px-3.5 py-2 text-sm font-bold text-navy shadow-sm sm:top-6 sm:left-6"><span aria-hidden className="size-2 rounded-full bg-green-bright" /> Vista del portal Fpay</figcaption>
           </figure>

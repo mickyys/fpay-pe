@@ -1,9 +1,8 @@
 import Link from "@/components/SiteLink";
 import { Logo } from "./Logo";
-import { footerMore, footerSellers } from "@/lib/site";
+import { asset, footerMore, footerSellers } from "@/lib/site";
 
-async function Year() {
-  "use cache";
+function Year() {
   return <>{new Date().getFullYear()}</>;
 }
 
@@ -25,7 +24,7 @@ export function Footer() {
           <ul className="mt-3">
             {footerMore.map((l) => (
               <li key={l.href}>
-                {l.external ? <a href={l.href} target="_blank" rel="noopener noreferrer" className={cls}>{l.label}</a> : <Link href={l.href} className={cls}>{l.label}</Link>}
+                {l.external ? <a href={l.href.startsWith("/") ? asset(l.href) : l.href} target="_blank" rel="noopener noreferrer" className={cls}>{l.label}</a> : <Link href={l.href} className={cls}>{l.label}</Link>}
               </li>
             ))}
           </ul>

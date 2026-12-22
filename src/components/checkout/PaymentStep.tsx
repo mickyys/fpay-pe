@@ -2,6 +2,7 @@
 import { useId, useState } from "react";
 import { Banknote, CreditCard, Gift, Landmark, Plus, ShoppingBag, Smartphone, Tag, Wallet } from "lucide-react";
 import Image from "next/image";
+import { asset } from "@/lib/site";
 
 const clp = (n: number) => `$${n.toLocaleString("es-CL")}`;
 
@@ -59,7 +60,7 @@ export function PaymentStep() {
               <label key={id} className={`relative flex cursor-pointer items-start gap-5 rounded-[5px] border bg-white px-5 py-[14px] transition-shadow has-[:focus-visible]:outline-3 has-[:focus-visible]:outline-ck-pistachio ${on ? "border-[1.5px] border-ck-pistachio shadow-[1px_1px_5px_rgba(0,0,0,0.14)]" : "border-ck-line hover:border-ck-pistachio/60"}`}>
                 <input type="radio" name="metodo" value={id} checked={on} onChange={() => setSelected(id)} className="sr-only" />
                 <span className="flex size-[60px] shrink-0 items-center justify-center">
-                  {fpay ? <Image src="/img/fpay-logo-v1.svg" alt="" width={44} height={44} /> : <Icon aria-hidden className="size-9 text-ck-pistachio" strokeWidth={1.5} />}
+                  {fpay ? <Image src={asset("/img/fpay-logo-v1.svg")} alt="" width={44} height={44} /> : <Icon aria-hidden className="size-9 text-ck-pistachio" strokeWidth={1.5} />}
                 </span>
                 <span className="min-h-[34px] flex-1 self-center">
                   <span className="block text-base font-bold tracking-[-0.1px]">{name}</span>
